@@ -1,9 +1,10 @@
 {
-  "name": "server",
+  "name": "laboratory-log-loan",
   "version": "1.0.0",
-  "description": "",
+  "description": "A logbook for managing computer use within a laboratory.",
   "main": "index.js",
   "scripts": {
+    "start": "node server/src/index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -12,5 +13,14 @@
   "type": "commonjs",
   "dependencies": {
     "express": "^5.3.0"
-  }
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yosgluis/Laboratory-log-loan.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Yosgluis/Laboratory-log-loan/issues"
+  },
+  "homepage": "https://github.com/Yosgluis/Laboratory-log-loan#readme"
 }
